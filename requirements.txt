@@ -1,0 +1,5 @@
+# Windows
+echo discord.py[voice]==2.7.0 > requirements.txt
+echo Flask==2.3.5 >> requirements.txt
+echo yt-dlp==2025.12.1 >> requirements.txt
+echo requests==2.32.0 >> requirements.txt
